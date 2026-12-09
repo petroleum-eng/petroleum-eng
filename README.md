@@ -1,6 +1,6 @@
 # Petroleum Engineering | Production Technology
 
-Welcome to my engineering space.
+An independent engineering initiative focused on practical petroleum engineering tools, production technology and smart automation.
 
 Sharing practical knowledge, engineering tools and
 automation solutions for the oil and gas industry.
