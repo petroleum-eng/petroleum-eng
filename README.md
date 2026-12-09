@@ -1,16 +1,25 @@
-## Hi there 👋
+# Petroleum Engineering | Production Technology
 
-<!--
-**petroleum-eng/petroleum-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my engineering space.
 
-Here are some ideas to get you started:
+Sharing practical knowledge, engineering tools and
+automation solutions for the oil and gas industry.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+
+- Production Technology
+- Petroleum Engineering
+- Well Performance Analysis
+- Production Optimization
+- IPR / VLP Modelling
+- Engineering Automation
+
+## Featured Project
+
+### Baloipro Petroleum
+
+Free Petroleum Engineering Software for Windows.
+
+Practical Engineering. Smart Automation.
+
+[Explore Baloipro](https://github.com/petroleum-eng/baloipro-petroleum-engineering)
